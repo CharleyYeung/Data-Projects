@@ -13950,3 +13950,6 @@ timestamp,line_name,status_description,is_disrupted2026-05-17 14:44:22,Central,C
 2026-12-07 02:58:25,Windrush,Windrush Line: Service will resume later this morning. ,True
 2026-12-07 16:36:25,Central,Central Line: Minor delays due to train cancellations.  ,True
 2026-12-08 05:26:05,Waterloo & City,Waterloo and City Line: Service will resume at 06:00. ,True
+2026-12-08 16:59:50,Bakerloo,Bakerloo Line: Minor delays due to an earlier faulty train at Wembley Central.  ,True
+2026-12-08 16:59:50,Central,Central Line: Minor delays due to train cancellations.  ,True
+2026-12-08 16:59:50,Jubilee,Jubilee Line: Minor delays due to train cancellations.  ,True
