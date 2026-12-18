@@ -14063,3 +14063,7 @@ timestamp,line_name,status_description,is_disrupted2026-05-17 14:44:22,Central,C
 2026-12-18 01:39:56,Weaver,Weaver Line: Service will resume later this morning. ,True
 2026-12-18 01:39:56,Windrush,Windrush Line: Service will resume later this morning. ,True
 2026-12-18 07:12:40,Circle,Circle Line: Minor delays due to train cancellations.  ,True
+2026-12-18 13:54:00,Bakerloo,Bakerloo Line: Severe delays due to train cancellations. Tickets are being accepted on London Buses  Lioness line  London Northwestern Railway and Thameslink.  ,True
+2026-12-18 13:54:00,Central,Central Line: Minor delays due to train cancellations. ,True
+2026-12-18 13:54:00,Jubilee,Jubilee Line: Minor delays due to train cancellations. ,True
+2026-12-18 13:54:00,Piccadilly,Piccadilly Line: Severe delays between Hammersmith and Cockfosters eastbound only while we conduct a track inspection at King's Cross St Pancras. GOOD SERVICE on the rest of the line. ,True
