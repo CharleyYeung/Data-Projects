@@ -1,67 +1,67 @@
 {
     "Bakerloo": {
-        "is_disrupted": true,
-        "reason": "Bakerloo Line: Service will resume later this morning.\r\n "
-    },
-    "Central": {
         "is_disrupted": false,
         "reason": "Normal Operation"
     },
-    "Circle": {
+    "Central": {
         "is_disrupted": true,
-        "reason": "Circle Line: Service will resume later this morning.\r\n "
+        "reason": "Central Line: Minor delays between Leytonstone and Epping due to train cancellations. GOOD SERVICE on the rest of the line. "
+    },
+    "Circle": {
+        "is_disrupted": false,
+        "reason": "Normal Operation"
     },
     "District": {
         "is_disrupted": true,
-        "reason": "District Line: Service will resume later this morning.\r\n "
+        "reason": "District Line: Minor delays between Turnham Green and Ealing Broadway westbound only due to train cancellations. GOOD SERVICE on the rest of the line. "
     },
     "DLR": {
-        "is_disrupted": true,
-        "reason": "Docklands Light Railway: Service will resume later this morning.\r\n "
+        "is_disrupted": false,
+        "reason": "Normal Operation"
     },
     "Elizabeth line": {
-        "is_disrupted": true,
-        "reason": "Service will resume later this morning.\r\n "
+        "is_disrupted": false,
+        "reason": "Normal Operation"
     },
     "Hammersmith & City": {
-        "is_disrupted": true,
-        "reason": "Hammersmith and City Line: Service will resume later this morning.\r\n "
+        "is_disrupted": false,
+        "reason": "Normal Operation"
     },
     "Jubilee": {
         "is_disrupted": false,
         "reason": "Normal Operation"
     },
     "Liberty": {
-        "is_disrupted": true,
-        "reason": "Liberty Line: Service will resume later this morning.\r\n "
-    },
-    "Lioness": {
-        "is_disrupted": true,
-        "reason": "Lioness Line: Service will resume later this morning.\r\n "
-    },
-    "Metropolitan": {
-        "is_disrupted": true,
-        "reason": "Metropolitan Line: Service will resume later this morning.\r\n "
-    },
-    "Mildmay": {
-        "is_disrupted": true,
-        "reason": "Mildmay Line: Service will resume later this morning.\r\n "
-    },
-    "Northern": {
         "is_disrupted": false,
         "reason": "Normal Operation"
+    },
+    "Lioness": {
+        "is_disrupted": false,
+        "reason": "Normal Operation"
+    },
+    "Metropolitan": {
+        "is_disrupted": false,
+        "reason": "Normal Operation"
+    },
+    "Mildmay": {
+        "is_disrupted": false,
+        "reason": "Normal Operation"
+    },
+    "Northern": {
+        "is_disrupted": true,
+        "reason": "Northern Line: Severe delays between Edgware and Golders Green while we fix a points failure at Edgware. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses. "
     },
     "Piccadilly": {
         "is_disrupted": false,
         "reason": "Normal Operation"
     },
     "Suffragette": {
-        "is_disrupted": true,
-        "reason": "Suffragette Line: Service will resume later this morning.\r\n "
+        "is_disrupted": false,
+        "reason": "Normal Operation"
     },
     "Tram": {
-        "is_disrupted": true,
-        "reason": "London Tramlink: Service will resume later this morning.\r\n "
+        "is_disrupted": false,
+        "reason": "Normal Operation"
     },
     "Victoria": {
         "is_disrupted": false,
@@ -69,11 +69,11 @@
     },
     "Waterloo & City": {
         "is_disrupted": true,
-        "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday.\r\n "
+        "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
     },
     "Weaver": {
-        "is_disrupted": true,
-        "reason": "Weaver Line: Service will resume later this morning.\r\n "
+        "is_disrupted": false,
+        "reason": "Normal Operation"
     },
     "Windrush": {
         "is_disrupted": false,
