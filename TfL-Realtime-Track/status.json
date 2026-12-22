@@ -4,8 +4,8 @@
         "reason": "Normal Operation"
     },
     "Central": {
-        "is_disrupted": false,
-        "reason": "Normal Operation"
+        "is_disrupted": true,
+        "reason": "Central Line: No service between Liverpool Street and Epping/Hainault and SEVERE DELAYS on the rest of the line while we deal with a trespasser on the track at Leytonstone. Tickets are being accepted on London Buses, Elizabeth line, Great Western Railway, Chiltern Railway's and Greater Anglia. "
     },
     "Circle": {
         "is_disrupted": false,
@@ -20,8 +20,8 @@
         "reason": "Normal Operation"
     },
     "Elizabeth line": {
-        "is_disrupted": false,
-        "reason": "Normal Operation"
+        "is_disrupted": true,
+        "reason": "Severe delays between Abbey Wood and Reading / Heathrow terminals and MINOR DELAYS between Whitechapel and Shenfield due to an earlier trespasser on the track at West Ealing. Tickets are being accepted on London Underground, DLR, London Buses, Great Western Railway, South Western Railway, Chiltern Railway's, Southeastern and Thameslink. Please use the Piccadilly line to travel between Heathrow Airport and Central London. "
     },
     "Hammersmith & City": {
         "is_disrupted": false,
@@ -76,7 +76,7 @@
         "reason": "Normal Operation"
     },
     "Windrush": {
-        "is_disrupted": true,
-        "reason": "Windrush Line: Minor delays between Highbury & Islington and New Cross / New Cross Gate / Clapham Junction due to train cancellations. GOOD SERVICE on the rest of the line.  "
+        "is_disrupted": false,
+        "reason": "Normal Operation"
     }
 }
