@@ -14197,3 +14197,5 @@ timestamp,line_name,status_description,is_disrupted2026-05-17 14:44:22,Central,C
 2026-12-23 19:12:42,Central,Central Line: Minor delays due to train cancellations. ,True
 2026-12-23 19:12:42,Elizabeth line,Minor delays between Abbey Wood and Paddington due to an earlier customer incident at Whitechapel. GOOD SERVICE on the rest of the line. ,True
 2026-12-23 19:12:42,Metropolitan,Metropolitan Line: Severe delays due to an earlier signal systems failure at Neasden. Tickets are being accepted on London Buses  Thameslink  Lioness line  Chiltern Railway's  and London Northwestern Railway services.  ,True
+2026-12-23 23:43:43,Central,Central Line: Minor delays due to train cancellations. ,True
+2026-12-23 23:43:43,Metropolitan,Metropolitan Line: Severe delays between Harrow-on-the-Hill and Uxbridge and MINOR DELAYS between Harrow-on-the-Hill and Watford due to an earlier signal failure at Neasden. GOOD SERVICE on the rest of the line. ,True
