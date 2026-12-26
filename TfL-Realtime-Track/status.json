@@ -1,23 +1,23 @@
 {
     "Bakerloo": {
         "is_disrupted": true,
-        "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day."
+        "reason": "Bakerloo Line: Service closed. Service will resume after 07:00 on 26 December. "
     },
     "Central": {
         "is_disrupted": true,
-        "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day."
+        "reason": "Central Line: Service closed. Service will resume after 07:00 on 26 December. There will be no service between White City and Ealing Broadway / Northolt due to planned engineering works. "
     },
     "Circle": {
         "is_disrupted": true,
-        "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day."
+        "reason": "Circle Line: Service closed. Service will resume after 07:00 on 26 December. "
     },
     "District": {
         "is_disrupted": true,
-        "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day."
+        "reason": "District Line: Service closed. Service will resume after 07:00 on 26 December. There will be no service between East Ham and Barking eastbound only and between Upney and East Ham westbound only due to planned engineering works and no service between Earl's Court and Kensington (Olympia) due to our amended Christmas timetable. "
     },
     "DLR": {
         "is_disrupted": true,
-        "reason": "DOCKLANDS LIGHT RAILWAY: Christmas Day, 25 December, no service throughout the network. Services resume on Boxing Day morning to a revised Sunday timetable."
+        "reason": "Docklands Light Railway: Service closed. Service will resume after 07:00 on 26 December. "
     },
     "Elizabeth line": {
         "is_disrupted": true,
@@ -25,11 +25,11 @@
     },
     "Hammersmith & City": {
         "is_disrupted": true,
-        "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day."
+        "reason": "Hammersmith and City Line: Service closed. Service will resume after 07:00 on 26 December. There will be no service between Moorgate and Barking due to planned engineering works. "
     },
     "Jubilee": {
         "is_disrupted": true,
-        "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day."
+        "reason": "Jubilee Line: Service closed. Service will resume after 07:00 on 26 December. "
     },
     "Liberty": {
         "is_disrupted": true,
@@ -41,19 +41,19 @@
     },
     "Metropolitan": {
         "is_disrupted": true,
-        "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day."
+        "reason": "Metropolitan Line: Service closed. Service will resume after 07:00 on 26 December. "
     },
     "Mildmay": {
         "is_disrupted": true,
-        "reason": "MILDMAY LINE: Christmas Day, 25 December, no service throughout the line. Services resume on Boxing Day morning to a revised Sunday timetable."
+        "reason": "Mildmay Line: Service closed. Service will resume after 07:00 on 27 December. "
     },
     "Northern": {
         "is_disrupted": true,
-        "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day."
+        "reason": "Northern Line: Service closed. Service will resume after 07:00 on 26 December. "
     },
     "Piccadilly": {
         "is_disrupted": true,
-        "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day."
+        "reason": "Piccadilly Line: Service closed. Service will resume after 07:00 on 26 December. There will be no service between Rayners Lane and Uxbridge due to our amended Christmas timetable.\r\n  "
     },
     "Suffragette": {
         "is_disrupted": true,
@@ -61,15 +61,15 @@
     },
     "Tram": {
         "is_disrupted": true,
-        "reason": "LONDON TRAMS: Christmas Day, 25 December, no service throughout the network. Services resume on Boxing Day morning to a revised Sunday timetable."
+        "reason": "London Tramlink: Service closed. Service will resume after 07:00 on 26 December.  "
     },
     "Victoria": {
         "is_disrupted": true,
-        "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day."
+        "reason": "Victoria Line: Service closed. Service will resume after 07:00 on 26 December. "
     },
     "Waterloo & City": {
         "is_disrupted": true,
-        "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day."
+        "reason": "Waterloo and City Line: Service closed. Service will resume at 06:00 on 29 December. "
     },
     "Weaver": {
         "is_disrupted": true,
@@ -77,6 +77,6 @@
     },
     "Windrush": {
         "is_disrupted": true,
-        "reason": "WINDRUSH LINE: Christmas Day, 25 December, no service throughout the line. Services resume on Boxing Day morning to a revised Sunday timetable."
+        "reason": "Windrush Line: Service closed. Service will resume after 07:00 on 27 December. "
     }
 }
