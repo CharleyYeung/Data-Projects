@@ -1,7 +1,7 @@
 {
     "Bakerloo": {
-        "is_disrupted": false,
-        "reason": "Normal Operation"
+        "is_disrupted": true,
+        "reason": "Bakerloo Line: No service between Stonebridge Park and Harrow & Wealdstone while we fix a signal failure at Kenton. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses, Lioness Line and London Northwestern Railway. "
     },
     "Central": {
         "is_disrupted": false,
@@ -44,8 +44,8 @@
         "reason": "Normal Operation"
     },
     "Mildmay": {
-        "is_disrupted": false,
-        "reason": "Normal Operation"
+        "is_disrupted": true,
+        "reason": "MILDMAY LINE: Tuesday 29, Wednesday 30 and Thursday 31 December, the 2229 train from Stratford to Richmond will terminate at Camden Road at 2249"
     },
     "Northern": {
         "is_disrupted": false,
