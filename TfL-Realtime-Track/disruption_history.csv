@@ -14514,3 +14514,8 @@ timestamp,line_name,status_description,is_disrupted2026-05-17 14:44:22,Central,C
 2026-12-31 02:57:53,Waterloo & City,Waterloo and City Line: Service will resume at 06:00. ,True
 2026-12-31 02:57:53,Weaver,Weaver Line: Service will resume later this morning. ,True
 2026-12-31 02:57:53,Windrush,Windrush Line: Service will resume later this morning. ,True
+2026-12-31 12:51:01,Bakerloo,Bakerloo Line: Minor delays due to train cancellations.  ,True
+2026-12-31 12:51:01,District,District Line: Minor delays between Tower Hill and Earl's Court westbound only due to an earlier faulty train at Upney. GOOD SERVICE on the rest of the line.  ,True
+2026-12-31 12:51:01,Elizabeth line,ELIZABETH LINE: Thursday 31 December  New Years Day 1 January and Saturday 2 January  no service between West Drayton and Reading. Use GWR services between Slough and Reading. There will also be no GWR services between Paddington and Slough / Greenford  with some long distance services diverted to/from Euston  not serving Reading. Replacement buses operate.,True
+2026-12-31 12:51:01,Piccadilly,PICCADILLY LINE: Boxing Day  26 December to Sunday 3 January  no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead.,True
+2026-12-31 12:51:01,Waterloo & City,WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January  no service on the line.,True
