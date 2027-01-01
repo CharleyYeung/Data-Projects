@@ -4,8 +4,8 @@
         "reason": "Normal Operation"
     },
     "Central": {
-        "is_disrupted": false,
-        "reason": "Normal Operation"
+        "is_disrupted": true,
+        "reason": "Central Line: Minor delays due to an earlier faulty train at North Acton. "
     },
     "Circle": {
         "is_disrupted": false,
@@ -32,20 +32,20 @@
         "reason": "Normal Operation"
     },
     "Liberty": {
-        "is_disrupted": false,
-        "reason": "Normal Operation"
+        "is_disrupted": true,
+        "reason": "Liberty Line: No service due to train cancellations. "
     },
     "Lioness": {
         "is_disrupted": false,
         "reason": "Normal Operation"
     },
     "Metropolitan": {
-        "is_disrupted": false,
-        "reason": "Normal Operation"
+        "is_disrupted": true,
+        "reason": "METROPOLITAN LINE: New Years Day, 1 January, between 0200 and 0900, no service between Baker Street and Aldgate. Use CIRCLE and HAMMERSMITH & CITY LINE services instead."
     },
     "Mildmay": {
-        "is_disrupted": false,
-        "reason": "Normal Operation"
+        "is_disrupted": true,
+        "reason": "Mildmay Line: Minor delays between Stratford and Willesden Junction due to train cancellations. GOOD SERVICE on the rest of the line. "
     },
     "Northern": {
         "is_disrupted": false,
