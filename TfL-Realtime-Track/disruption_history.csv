@@ -14541,3 +14541,8 @@ timestamp,line_name,status_description,is_disrupted2026-05-17 14:44:22,Central,C
 2027-01-01 17:03:39,Mildmay,Mildmay Line: Severe delays between Willesden Junction and Clapham Junction and MINOR DLEAYS on the rest of the line due to train cancellations. ,True
 2027-01-01 17:03:39,Piccadilly,PICCADILLY LINE: Boxing Day  26 December to Sunday 3 January  no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead.,True
 2027-01-01 17:03:39,Waterloo & City,WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January  no service on the line.,True
+2027-01-01 22:43:19,Bakerloo,Bakerloo Line: Severe delays due to train cancellations. London Buses  Lioness line  London Northwestern Railway and Thameslink are accepting valid tickets via any reasonable route. ,True
+2027-01-01 22:43:19,Elizabeth line,ELIZABETH LINE: Thursday 31 December  New Years Day 1 January and Saturday 2 January  no service between West Drayton and Reading. Use GWR services between Slough and Reading. There will also be no GWR services between Paddington and Slough / Greenford  with some long distance services diverted to/from Euston  not serving Reading. Replacement buses operate.,True
+2027-01-01 22:43:19,Mildmay,Mildmay Line: Minor delays due to train cancellations. ,True
+2027-01-01 22:43:19,Piccadilly,PICCADILLY LINE: Boxing Day  26 December to Sunday 3 January  no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead.,True
+2027-01-01 22:43:19,Waterloo & City,WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January  no service on the line.,True
